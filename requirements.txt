@@ -1,0 +1,3 @@
+# Kolumella, uso base (circa 5 MB). PyQt6, PyGObject/Poppler, pycairo e Pillow
+# arrivano dai pacchetti di sistema: il venv va creato con --system-site-packages.
+pypdf==7.4.2

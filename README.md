@@ -18,9 +18,6 @@ Lightweight PDF editor for Linux. It works locally: documents are not sent to on
   including dual-PIN cards, with card PIN + signature PIN (optional component)
 - Visible signature with an image, placed anywhere on the page (PAdES only), and time stamps
 
-As far as we know, it is the first open source app for Linux that creates CAdES signatures with
-dual-PIN cards (card PIN + signature PIN).
-
 ![Signature dialog](docs/sign-dialog.png)
 
 **Warning:** the "Layer on top" whiteout and cropping hide content, but do not remove it from the

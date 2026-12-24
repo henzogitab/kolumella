@@ -16,9 +16,6 @@ Editor PDF leggero per Linux. Lavora in locale: i documenti non vengono inviati 
   PKCS#11, comprese le tessere con doppio PIN, cioè PIN scheda + PIN firma (componente opzionale)
 - Firma grafica con immagine nel punto scelto della pagina (solo PAdES) e marca temporale
 
-A quanto ci risulta, è la prima app open source per Linux che firma in CAdES con tessere con
-doppio PIN (PIN scheda + PIN firma).
-
 ![Finestra principale](docs/main-window.png)
 ![Finestra di firma](docs/sign-dialog.png)
 
